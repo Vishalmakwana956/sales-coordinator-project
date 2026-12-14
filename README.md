@@ -54,3 +54,27 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 - **Quote_Builder** | Quote total, estimated margin and approval level |
 - **Pivots / Dashboard** | Revenue by month, channel, discount, customer and warehouse |
 - **Data Quality** | Checks for duplicates, blanks, dates and revenue totals |
+
+![Order Lookup Screenshot]
+![Quote Builder Screenshot]
+
+## Salesforce (Developer Org Edition)
+
+I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dataloader.io, in dependency order:
+- Accounts: 48
+- Products: 44
+- Price Book Entries: 44
+- Opportunities: 150
+- Opportunity Products: 150
+
+#### Created in Salesforce:
+- Custom Fields: Ship Date, Delivery Date, Warehouse, Order Status, Sales Channel, Sales Team ID
+- Formula fields: Cycle Days, Is Late (over 21 days)
+- Record-triggered flow that marks late orders
+- Reports: Orders by Channel & Team, Late Orders, Revenue by Warehouse, Sample Revenue by Year
+- Verified: 150 opportunities totaling $1,362,739.91, matching the sheet.
+
+### Findings:
+In the sample, 67 of the 150 orders took more than 21 days.
+![Opportunity Record Screenshot]
+![Salesforce Dashboard Screenshot]
