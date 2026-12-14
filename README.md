@@ -27,3 +27,6 @@ Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% 
 366 lines (4.6%) sold below cost, all at discounts of 15% or more. 283 of them were at 30% or 40% discount rate.
 * Action: Block or escalate any quote with a negative margin.
 
+### 3. Nearly Half of Orders Miss a 21-Day Delivery Target
+47% of orders took longer than 21 days for delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
+* Action: Consult with management and explore ways to expedite order-to-ship process.  
