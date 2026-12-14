@@ -30,3 +30,10 @@ Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% 
 ### 3. Nearly Half of Orders Miss a 21-Day Delivery Target
 47% of orders took longer than 21 days for delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
 * Action: Consult with management and explore ways to expedite order-to-ship process.  
+
+### 4. Revenue Was Flat
+From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June 2018 - December 2018 to June 2020 - December 2020, 2020 was about 5% below 2018. 
+* Action: Review account and channel plans with sales leadership.
+
+### Additional Finding
+In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-NMK10003, handled 32%, which is a concentration risk.
