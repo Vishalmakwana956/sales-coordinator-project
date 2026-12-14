@@ -21,4 +21,4 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 
 ### 1. Deep Discounts Erode Profits
 Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% and 40% brought in $4.8 million but only $222 thousand profit (4.6% margin). Average quantity stayed about 4.5 units at every discount level, meaning deeper discounts did not result in larger orders.
-* Action: * Require director approval at 30% discount rate and above to check margin rate before a quote goes out.
+* Action: Require director approval at 30% discount rate and above to check margin rate before a quote goes out.
