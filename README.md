@@ -56,6 +56,7 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 - **Data Quality** | Checks for duplicates, blanks, dates and revenue totals |
 
 ![Order Lookup Screenshot]
+
 ![Quote Builder Screenshot]
 
 ## Salesforce (Developer Org Edition)
@@ -76,5 +77,6 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 
 ### Findings:
 In the sample, 67 of the 150 orders took more than 21 days.
+
 ![Opportunity Record Screenshot]
 ![Salesforce Dashboard Screenshot]
