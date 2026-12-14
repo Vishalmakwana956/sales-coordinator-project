@@ -37,3 +37,6 @@ From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing
 
 ### *Additional Finding*
 In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-NMK10003, handled 32%, which is a concentration risk.
+
+## Data & Cleanup
+- Source: [US Regional Sales Dataset on Kaggle](https://www.kaggle.com/datasets/dorothyjoel/us-regional-sales) 
