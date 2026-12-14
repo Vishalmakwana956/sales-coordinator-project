@@ -79,4 +79,5 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 In the sample, 67 of the 150 orders took more than 21 days.
 
 ![Opportunity Record Screenshot]
+
 ![Salesforce Dashboard Screenshot]
