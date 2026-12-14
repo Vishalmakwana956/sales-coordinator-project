@@ -61,7 +61,6 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 ### Quote Builder Screenshot
 <img width="540" height="524" alt="Quote Builder Screenshot" src="https://github.com/user-attachments/assets/ae0638e0-cb33-4d41-a9f3-2f300cc7e56c" />
 
-
 ## Salesforce (Developer Org Edition)
 
 I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dataloader.io, in dependency order:
@@ -83,7 +82,8 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 - In-Store had the most revenue about $500k
 - WARE-NMK1003 was the largest warehouse, about $425k
 
-![Opportunity Record Screenshot]
+### Opportunity Record Screenshot
+<img width="1535" height="888" alt="Opportunity Record Screenshot" src="https://github.com/user-attachments/assets/abdb9db7-c416-4383-8ab0-3f244d3aa1a6" />
 
 ## Assumptions and Limits
 - The approval tiers and 21-day delivery targets are my own assumptions
