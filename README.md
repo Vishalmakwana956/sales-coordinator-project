@@ -35,7 +35,7 @@ Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% 
 From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June 2018 - December 2018 to June 2020 - December 2020, 2020 was about 5% below 2018. 
 * Action: Review account and channel plans with sales leadership.
 
-### *Additional Finding*
+### *Additional Findings*
 In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-NMK10003, handled 32%, which is a concentration risk.
 
 ## Data & Cleanup
