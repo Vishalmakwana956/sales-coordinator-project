@@ -94,3 +94,7 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 - Track leads and open opportunities to report on pipeline
 - Compare delivery dates with promised dates instead of assumed target of 21 days
 - Break late orders down by warehouse and product
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/vishal-makwana-7b1804196/)
+- Email: Vishalmakwana056@gmail.com
