@@ -68,16 +68,29 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 - Opportunities: 150
 - Opportunity Products: 150
 
-#### Created in Salesforce:
+#### What I Built in Salesforce:
 - Custom Fields: Ship Date, Delivery Date, Warehouse, Order Status, Sales Channel, Sales Team ID
 - Formula fields: Cycle Days, Is Late (over 21 days)
-- Record-triggered flow that marks late orders
+- Flow that sets Order Status to Late
 - Reports: Orders by Channel & Team, Late Orders, Revenue by Warehouse, Sample Revenue by Year
 - Verified: 150 opportunities totaling $1,362,739.91, matching the sheet.
 
-### Findings:
-In the sample, 67 of the 150 orders took more than 21 days.
+### What it Showed (150 Order Sample):
+- 67 orders took more than 21 days from order to delivery
+- In-Store had the most revenue about $500k
+- WARE-NMK1003 was the largest warehouse, about $425k
 
 ![Opportunity Record Screenshot]
 
-![Salesforce Dashboard Screenshot]
+## Assumptions and Limits
+- The approval tiers and 21-day delivery targets are my own assumptions
+- The data has IDs only, so names such as "Customer 12" are lables
+- There are no leads or open delas, so lead conversion and pipeline stages are not covered
+- I set every loaded order to Closed Won (and Delivered)
+- Quote prices are historical averages, not a price list
+- This is a public practice dataset, not a real company's records
+
+## Next Steps
+- Track leads and open opportunities to report on pipeline
+- Compare delivery dates with promised dates instead of assumed target of 21 days
+- Break late orders down by warehouse and product
