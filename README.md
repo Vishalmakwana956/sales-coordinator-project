@@ -44,3 +44,6 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 - Converted currency text such as "$1,001.18" into numbers
 - Added revenue, cost, profit, margin, cycle-time and discount tier columns
 - Built lookups, pivot tables, charts, and dashboards
+
+## [Google Sheets Workbook](https://docs.google.com/spreadsheets/d/1n5f4EPpGfzfXqTPa396G_4XfG7iniZAkxxNMQSkiYvQ/edit?usp=sharing)
+| Tab | What it does |
