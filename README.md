@@ -6,3 +6,9 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 - Kaggle.com
 - Google Sheets
 - Salesforce (Developer Org Edition)
+
+## Goals
+- Keep order records accurate, organized and verifiable
+- Answer "where is my order?" quickly
+- Build quotes and flag discounts that need approval
+- Report revenue, profit and delivery performance to sales leadership
