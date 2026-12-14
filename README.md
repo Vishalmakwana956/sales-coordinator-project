@@ -12,3 +12,9 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 - Answer "where is my order?" quickly
 - Build quotes and flag discounts that need approval
 - Report revenue, profit and delivery performance to sales leadership
+
+## Key Findings
+- Net Revenue: $73 million
+- Profit: $21.2 million (29.1% margin)
+- Orders: 7,991
+- Average Order to Delivery time: 20.7 days
