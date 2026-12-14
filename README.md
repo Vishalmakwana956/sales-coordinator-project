@@ -55,10 +55,11 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 - **Pivots / Dashboard** | Revenue by month, channel, discount, customer and warehouse |
 - **Data Quality** | Checks for duplicates, blanks, dates and revenue totals |
 
-![Order Lookup Screenshot] <img width="641" height="505" alt="Order Lookup Screenshot" src="https://github.com/user-attachments/assets/d29f5d72-528a-4980-a00a-761ee0db4e74" />
+### Order Lookup Screenshot
+<img width="641" height="505" alt="Order Lookup Screenshot" src="https://github.com/user-attachments/assets/d29f5d72-528a-4980-a00a-761ee0db4e74" />
 
-
-![Quote Builder Screenshot] <img width="540" height="524" alt="Quote Builder Screenshot" src="https://github.com/user-attachments/assets/ae0638e0-cb33-4d41-a9f3-2f300cc7e56c" />
+### Quote Builder Screenshot
+<img width="540" height="524" alt="Quote Builder Screenshot" src="https://github.com/user-attachments/assets/ae0638e0-cb33-4d41-a9f3-2f300cc7e56c" />
 
 
 ## Salesforce (Developer Org Edition)
