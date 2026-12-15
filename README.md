@@ -47,14 +47,14 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 
 ## [Google Sheets Workbook](https://docs.google.com/spreadsheets/d/1n5f4EPpGfzfXqTPa396G_4XfG7iniZAkxxNMQSkiYvQ/edit?usp=sharing)
 #### | Tab | What it does |
-|---|---|
-- |**Raw_Data / Clean_Data** | Original import and the cleaned, calculated version |
-- |**Lookups** | Discount approval tiers and product averages |
-- |**Order_Lookup** | Order status by order number, XLOOKUP checked against VLOOKUP |
-- |**Customer_Lookup** | Orders, revenue, profit and last order for an account |
-- |**Quote_Builder** | Quote total, estimated margin and approval level |
-- |**Pivots / Dashboard** | Revenue by month, channel, discount, customer and warehouse |
-- |**Data Quality** | Checks for duplicates, blanks, dates and revenue totals |
+| --- | --- |
+- | **Raw_Data / Clean_Data** | Original import and the cleaned, calculated version |
+- | **Lookups** | Discount approval tiers and product averages |
+- | **Order_Lookup** | Order status by order number, XLOOKUP checked against VLOOKUP |
+- | **Customer_Lookup** | Orders, revenue, profit and last order for an account |
+- | **Quote_Builder** | Quote total, estimated margin and approval level |
+- | **Pivots / Dashboard** | Revenue by month, channel, discount, customer and warehouse |
+- | **Data Quality** | Checks for duplicates, blanks, dates and revenue totals |
 
 ### Order Lookup Screenshot
 <img width="641" height="505" alt="Order Lookup Screenshot" src="https://github.com/user-attachments/assets/d29f5d72-528a-4980-a00a-761ee0db4e74" />
