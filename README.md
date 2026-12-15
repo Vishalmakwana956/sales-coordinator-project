@@ -5,7 +5,7 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 ## Tools
 - Kaggle.com
 - Google Sheets
-- Salesforce (Developer Org Edition)
+- Salesforce (Developer Edition)
 
 ## Goals
 - Keep order records accurate, organized and verifiable
@@ -21,22 +21,22 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 
 ### 1. Deep Discounts Erode Profits
 Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% and 40% brought in $4.8 million but only $222 thousand profit (4.6% margin). Average quantity stayed about 4.5 units at every discount level, meaning deeper discounts did not result in larger orders.
-* Action: Require director approval at 30% discount rate and above to check margin rate before a quote goes out.
+* Action: Require director approval for discounts of 30% and above, so margin is checked before a quote goes out.
 
 ### 2. Some Order Lines Lose Money
-366 lines (4.6%) sold below cost, all at discounts of 15% or more. 283 of them were at 30% or 40% discount rate.
+366 lines (4.6%) sold below cost, all at discounts of 15% or more. 283 of them were at a 30% or 40% discount rate.
 * Action: Block or escalate any quote with a negative margin.
 
 ### 3. Nearly Half of Orders Miss a 21-Day Delivery Target
-47% of orders took longer than 21 days for delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
-* Action: Consult with management and explore ways to expedite order-to-ship process.  
+47% of orders took more than 21 days from order to delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
+* Action: Consult with management and explore ways to expedite order-to-ship process.
 
 ### 4. Revenue Was Flat
 From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June 2018 - December 2018 to June 2020 - December 2020, 2020 was about 5% below 2018. 
 * Action: Review account and channel plans with sales leadership.
 
 ### *Additional Findings*
-In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-NMK10003, handled 32%, which is a concentration risk.
+In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-NMK1003, handled 32%, which is a concentration risk.
 
 ## Data & Cleanup
 - Source: [US Regional Sales Dataset on Kaggle](https://www.kaggle.com/datasets/dorothyjoel/us-regional-sales)
@@ -47,6 +47,7 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 
 ## [Google Sheets Workbook](https://docs.google.com/spreadsheets/d/1n5f4EPpGfzfXqTPa396G_4XfG7iniZAkxxNMQSkiYvQ/edit?usp=sharing)
 #### | Tab | What it does |
+|---|---|
 - **Raw_Data / Clean_Data** | Original import and the cleaned, calculated version |
 - **Lookups** | Discount approval tiers and product averages |
 - **Order_Lookup** | Order status by order number, XLOOKUP checked against VLOOKUP |
@@ -75,7 +76,7 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 - Formula fields: Cycle Days, Is Late (over 21 days)
 - Flow that sets Order Status to Late
 - Reports: Orders by Channel & Team, Late Orders, Revenue by Warehouse, Sample Revenue by Year
-- Verified: 150 opportunities totaling $1,362,739.91, matching the sheet.
+- Verified: 150 opportunities totaling $1,362,739.97, matching the sheet.
 
 ### What it Showed (150 Order Sample):
 - 67 orders took more than 21 days from order to delivery
@@ -86,16 +87,16 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 <img width="1535" height="888" alt="Opportunity Record Screenshot" src="https://github.com/user-attachments/assets/abdb9db7-c416-4383-8ab0-3f244d3aa1a6" />
 
 ## Assumptions and Limits
-- The approval tiers and 21-day delivery targets are my own assumptions
-- The data has IDs only, so names such as "Customer 12" are lables
-- There are no leads or open delas, so lead conversion and pipeline stages are not covered
+- The approval tiers and the 21-day delivery target are my own assumptions
+- The data has IDs only, so names such as "Customer 12" are labels
+- There are no leads or open deals, so lead conversion and pipeline stages are not covered
 - I set every loaded order to Closed Won (and Delivered)
 - Quote prices are historical averages, not a price list
 - This is a public practice dataset, not a real company's records
 
 ## Next Steps
 - Track leads and open opportunities to report on pipeline
-- Compare delivery dates with promised dates instead of assumed target of 21 days
+- Compare delivery dates with promised dates instead of the assumed target of 21 days
 - Break late orders down by warehouse and product
 
 ## Connect With Me
