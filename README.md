@@ -2,6 +2,9 @@
 
 I built a sales operations workflow from 7,991 regional sales orders (May 2018 to December 2020): cleaning order data, looking up order status, building quotes with discount approval, and reporting in Google Sheets and Salesforce.
 
+### Salesforce Dashboard 
+<img width="1535" height="886" alt="Salesforce Dashboard" src="https://github.com/user-attachments/assets/fe768e70-1e18-45c0-9451-6ea3d66fc207" />
+
 ## Tools
 - Kaggle.com
 - Google Sheets
