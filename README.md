@@ -3,7 +3,8 @@
 I built a sales operations workflow from 7,991 regional sales orders (May 2018 to December 2020): cleaning order data, looking up order status, building quotes with discount approval, and reporting in Google Sheets and Salesforce.
 
 ### Salesforce Dashboard 
-<img width="1535" height="886" alt="Salesforce Dashboard" src="https://github.com/user-attachments/assets/fe768e70-1e18-45c0-9451-6ea3d66fc207" />
+<img width="1535" height="885" alt="Screenshot 2026-12-17 213329" src="https://github.com/user-attachments/assets/87acd3a8-fa36-4412-ab24-8420dddd2c0b" />
+
 
 ## Skills Demonstrated
 - Order Tracking & Status Lookup: XLOOKUP and VLOOKUP cross-checks, with dropdown order selection (Google Sheets)
@@ -11,7 +12,7 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 - Data Cleaning: Fixed mixed date formats and currency text across 7,991 records
 - Reporting: Pivot tables, charts and a dashboard on revenue, profit and delivery time
 - CRM (Salesforce Developer Edition): loaded Accounts, Products, Price Book Entries, Opportunities and Opportunity Products via dataloader.io
-- Salesforce Setup: Custom fields, formula fields, a Flow, reports and a dashboard
+- Salesforce Setup: Custom fields, formula fields, reports and a dashboard
 - Analysis to Action: Each finding has a recommended next step for sales leadership
 
 ### Tools
