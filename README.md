@@ -6,8 +6,8 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 <img width="1535" height="885" alt="Screenshot 2026-12-17 213329" src="https://github.com/user-attachments/assets/87acd3a8-fa36-4412-ab24-8420dddd2c0b" />
 
 ## Skills Demonstrated
-- Order Tracking & Status Lookup: XLOOKUP and VLOOKUP cross-checks, with dropdown order selection (Google Sheets)
-- Quoting & Discount Approval: Quote builder with margin flags and a 3 tier approval policy
+- Order Tracking & Status Lookup: XLOOKUP and VLOOKUP cross-checks with dropdown order selection (Google Sheets)
+- Quoting & Discount Approval: Quote builder with margin flags and a three-tier approval policy
 - Data Cleaning: Fixed mixed date formats and currency text across 7,991 records
 - Reporting: Pivot tables, charts and a dashboard on revenue, profit and delivery time
 - CRM (Salesforce Developer Edition): loaded Accounts, Products, Price Book Entries, Opportunities and Opportunity Products via dataloader.io
@@ -31,7 +31,7 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 - Orders: 7,991
 - Average Order to Delivery time: 20.7 days
 
-### 1. Deep Discounts Erode Profits
+### 1. Deep Discounts Erode Profit
 Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% and 40% brought in $4.8 million but only $222 thousand profit (4.6% margin). Average quantity stayed about 4.5 units at every discount level, meaning deeper discounts did not result in larger orders.
 * Action: Require director approval for discounts of 30% and above, so margin is checked before a quote goes out.
 
@@ -41,10 +41,10 @@ Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% 
 
 ### 3. Nearly Half of Orders Miss a 21-Day Delivery Target
 47% of orders took more than 21 days from order to delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
-* Action: Flag orders approaching 10 days that have not been shipped and make them priority orders and ensure warehouses fulfill orders before carriers/couriers final route of the day.
+* Action: Flag orders approaching 10 days that have not been shipped and make them priority orders. Ensure warehouses fulfill orders before carrier's final route of the day.
 
 ### 4. Revenue Was Flat *(Dashboard & Revenue by Year Report show 50 samples from each year, 2018-2020)*
-From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June 2018 - December 2018 to June 2020 - December 2020, 2020 was about 5% below 2018. 
+From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June-December 2018 to June-December 2020, 2020 was about 5% below 2018. 
 
 * Action: Review account and channel plans with sales leadership. 
 
@@ -76,7 +76,7 @@ In-Store was the largest channel (41% of net revenue), and one warehouse, WARE-N
 ### Quote Builder Screenshot
 <img width="540" height="524" alt="Quote Builder Screenshot" src="https://github.com/user-attachments/assets/ae0638e0-cb33-4d41-a9f3-2f300cc7e56c" />
 
-## Salesforce (Developer Org Edition)
+## Salesforce (Developer Edition)
 
 I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dataloader.io, in dependency order:
 - Accounts: 48
@@ -97,8 +97,8 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 
 ### What it Showed (150 Order Sample):
 - 67 orders took more than 21 days from order to delivery
-- In-Store had the most revenue about $500k
-- WARE-NMK1003 was the largest warehouse, about $425k
+- In-Store had the most revenue, about $500 thousand
+- WARE-NMK1003 was the largest warehouse, about $425 thousand
 
 ### Opportunity Record Screenshot
 <img width="1535" height="888" alt="Opportunity Record Screenshot" src="https://github.com/user-attachments/assets/abdb9db7-c416-4383-8ab0-3f244d3aa1a6" />
