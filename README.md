@@ -5,7 +5,6 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 ### Salesforce Dashboard 
 <img width="1535" height="885" alt="Screenshot 2026-12-17 213329" src="https://github.com/user-attachments/assets/87acd3a8-fa36-4412-ab24-8420dddd2c0b" />
 
-
 ## Skills Demonstrated
 - Order Tracking & Status Lookup: XLOOKUP and VLOOKUP cross-checks, with dropdown order selection (Google Sheets)
 - Quoting & Discount Approval: Quote builder with margin flags and a 3 tier approval policy
