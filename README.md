@@ -11,7 +11,7 @@ I built a sales operations workflow from 7,991 regional sales orders (May 2018 t
 - Data Cleaning: Fixed mixed date formats and currency text across 7,991 records
 - Reporting: Pivot tables, charts and a dashboard on revenue, profit and delivery time
 - CRM (Salesforce Developer Edition): loaded Accounts, Products, Price Book Entries, Opportunities and Opportunity Products via dataloader.io
-- Salesforce Setup: Custom fields, formula fields, reports and a dashboard
+- Salesforce Setup: Custom fields, formula fields, flow, reports and a dashboard
 - Analysis to Action: Each finding has a recommended next step for sales leadership
 
 ### Tools
@@ -91,6 +91,9 @@ I loaded a sample of 150 orders (50 per year, 2018-2020) into Salesforce via dat
 - Flow that sets Order Status to Late
 - Reports: Orders by Channel & Team, Late Orders, Revenue by Warehouse, Sample Revenue by Year
 - Verified: 150 opportunities totaling $1,362,739.97, matching the sheet.
+
+### Salesforce Order Status to Late Flow Screenshot
+<img width="1535" height="891" alt="Screenshot 2026-12-22 141610" src="https://github.com/user-attachments/assets/59095aef-1070-4324-ad94-d13881573b53" />
 
 ### What it Showed (150 Order Sample):
 - 67 orders took more than 21 days from order to delivery
