@@ -44,9 +44,9 @@ Margin fell from 34.1% at a 5% discount to -2% at a 40% discount. Orders at 30% 
 47% of orders took more than 21 days from order to delivery. Order-to-ship averaged 15.2 days against 5.5 days from ship to delivery, and late rates were similar across channels (46% to 49%).
 * Action: Consult with management and explore ways to expedite order-to-ship process.
 
-### 4. Revenue Was Flat
+### 4. Revenue Was Flat *(Dashboard & Revenue by Year Report show 50 samples from each year, 2018-2020)*
 From 2019 to 2020, revenue rose 1.2% ($27.8 million to $28.1 million). Comparing June 2018 - December 2018 to June 2020 - December 2020, 2020 was about 5% below 2018. 
-(Dashboard & Revenue by Year Report show 50 samples from each year, 2018-2020)
+
 * Action: Review account and channel plans with sales leadership. 
 
 ### Additional Findings
